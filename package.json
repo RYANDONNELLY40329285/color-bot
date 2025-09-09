@@ -1,0 +1,20 @@
+{
+  "name": "add-a-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "register": "node register-commands.js",
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.22.1",
+    "dotenv": "^17.2.2"
+  },
+  "description": ""
+}
